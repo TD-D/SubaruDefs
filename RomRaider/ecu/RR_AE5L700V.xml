@@ -626,6 +626,8 @@
     <table name="(P0461) FUEL LEVEL SENSOR RANGE/PERF" storageaddress="9E647" />
     <table name="(P0462) FUEL LEVEL SENSOR LOW INPUT" storageaddress="9E645" />
     <table name="(P0463) FUEL LEVEL SENSOR HIGH INPUT" storageaddress="9E646" />
+    <table name="(P04AC) EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE B CIRCUIT LOW" storageaddress="9E6F5" />
+    <table name="(P04DB) CRANKCASE VENTILATION SYSTEM DISCONNECTED" storageaddress="9E6F9" />
     <table name="(P0500) VEHICLE SPEED SENSOR A" storageaddress="9E63D" />
     <table name="(P0506) IDLE CONTROL RPM LOWER THAN EXPECTED" storageaddress="9E64A" />
     <table name="(P0507) IDLE CONTROL RPM HIGH THAN EXPECTED" storageaddress="9E64B" />
@@ -5880,6 +5882,16 @@
     </table>
     <table type="Switch" name="(P0483) RADIATOR FAN RATIONALITY CHECK" category="Diagnostic Trouble Codes" sizey="1">
       <description>COOLING FAN RATIONALITY CHECK. To disable this DTC, make sure the box above is unchecked. Off-road use only.</description>
+      <state name="on" data="01" />
+      <state name="off" data="00" />
+    </table>
+    <table type="Switch" name="(P04AC) EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE B CIRCUIT LOW" category="Diagnostic Trouble Codes" sizey="1">
+      <description>(P04AC) EVAPORATIVE EMISSION SYSTEM PURGE CONTROL VALVE B CIRCUIT LOW. To disable this DTC, make sure the box above is unchecked. Off-road use only.</description>
+      <state name="on" data="01" />
+      <state name="off" data="00" />
+    </table>
+	<table type="Switch" name="(P04DB) CRANKCASE VENTILATION SYSTEM DISCONNECTED" category="Diagnostic Trouble Codes" sizey="1">
+      <description>(P04DB) CRANKCASE VENTILATION SYSTEM DISCONNECTED. To disable this DTC, make sure the box above is unchecked. Off-road use only.</description>
       <state name="on" data="01" />
       <state name="off" data="00" />
     </table>
